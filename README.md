@@ -40,8 +40,8 @@ Unity's bundled Gradle launcher can be used.
 
 The `buildIl2Cpp` task retains its original body and is disabled.
 `libil2cpp.so` was compiled using the declared Unity NDK, and the
-generated C++ intermediate project has been removed. CMake still builds
-the GameActivity and frame pacing glue.
+generated C++ intermediate project has been removed. CMake builds
+the GameActivity glue (`libgame.so`) and includes the NDK C++ runtime.
 
 ## Validation performed
 
