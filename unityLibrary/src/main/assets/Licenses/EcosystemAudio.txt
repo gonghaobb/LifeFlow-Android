@@ -1,0 +1,106 @@
+# LifeFlow ecosystem audio
+
+# Desert audio credits
+
+- **DuneWindBed.ogg** — felix.blume, Freesound - Wind blowing into some cactus spine, on the top of the mountain, in the desert of Atacama (Chile). by felix.blume. https://freesound.org/s/156414/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Atacama wind; midrange air and soft gusts for the open dune.
+- **DuneLeeGusts.ogg** — Benbojangles, Freesound - Desert binaural Wind.WAV by Benbojangles. https://freesound.org/s/457159/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Separate desert wind recording, shaped to suggest blowing sand on the lee.
+- **DuneScrubBed.ogg** — fran_marenco, Freesound - Low wind guts vegetation by fran_marenco. https://freesound.org/s/852882/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Field-recorded shrub rustle raised above the animal contact sounds.
+- **SaxaulRustleA.ogg** — fran_marenco, Freesound - Low wind guts vegetation by fran_marenco. https://freesound.org/s/852882/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Wind-driven shrub contact foley.
+- **SaxaulRustleB.ogg** — fran_marenco, Freesound - Low wind guts vegetation by fran_marenco. https://freesound.org/s/852882/ · https://creativecommons.org/publicdomain/zero/1.0/
+  A second wind-driven shrub phrase.
+- **EphemeralRustle.ogg** — felix.blume, Freesound - Wind in dry tall grass bulrush type, close recording with muffled air sometimes, gust of wind, far away tree, recorded in Arivaca Road desert in Arizona by felix.blume. https://freesound.org/s/666175/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Dry grass movement foley.
+- **CalligonumRustle.ogg** — fran_marenco, Freesound - Low wind guts vegetation by fran_marenco. https://freesound.org/s/852882/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Fine branch and dry fruit contact foley.
+- **CorsacGaitA.ogg** — DasDeer, Freesound - Sand walk.WAV by DasDeer. https://freesound.org/s/161815/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Short grain contact foley with heel thump reduced; no call.
+- **CorsacGaitB.ogg** — DasDeer, Freesound - Sand walk.WAV by DasDeer. https://freesound.org/s/161815/ · https://creativecommons.org/publicdomain/zero/1.0/
+  A second short grain contact; no call.
+- **GerbilGaitA.ogg** — DasDeer, Freesound - Sand walk.WAV by DasDeer. https://freesound.org/s/161815/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Soft quick sand scuff; no call.
+- **GerbilGaitB.ogg** — DasDeer, Freesound - Sand walk.WAV by DasDeer. https://freesound.org/s/161815/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Alternate light sand scuff; no call.
+- **LizardSkim.ogg** — DasDeer, Freesound - Sand walk.WAV by DasDeer. https://freesound.org/s/161815/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Subtle sand grain movement; no call.
+- **DuneLocalGustA.ogg** — Benbojangles, Freesound - Desert binaural Wind.WAV by Benbojangles. https://freesound.org/s/457159/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Field-recorded desert gust, heard locally over the dune lee.
+- **DuneLocalGustB.ogg** — Benbojangles, Freesound - Desert binaural Wind.WAV by Benbojangles. https://freesound.org/s/457159/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Separate wind phrase, stronger on exposed dry sand.
+- **CalligonumRustleB.ogg** — fran_marenco, Freesound - Low wind guts vegetation by fran_marenco. https://freesound.org/s/852882/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Short dry scrub contact phrase used as wind-driven plant foley.
+
+Edits: excerpts, mono downmix, resampling, band limiting, fades or loop crossfade, soft limiting and level adjustment. Exact settings and file hashes are in recordings.json.
+
+# Coast audio credits
+
+- **OuterBreakers.ogg** — ralph.whitehead, Freesound - Waves On The Beach.wav by ralph.whitehead. https://freesound.org/s/470647/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Outer surf field recording.
+- **TideWash.ogg** — plantmonkey, Freesound - Waves on a sand bar by plantmonkey. https://freesound.org/s/459813/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Smaller swash moving at the tide line.
+- **DuneGrass.ogg** — felix.blume, Freesound - Wind in dry tall grass bulrush type, close recording with muffled air sometimes, gust of wind, far away tree, recorded in Arivaca Road desert in Arizona by felix.blume. https://freesound.org/s/666175/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Dune grass substitute; field-recorded dry grass.
+- **SanderlingA.ogg** — Sonothèque ADVL, Sanderling (Calidris alba) · call, social call. https://xeno-canto.org/938617 · https://creativecommons.org/publicdomain/zero/1.0/
+  Sanderling social calls.
+- **SanderlingB.ogg** — Sonothèque ADVL, Sanderling (Calidris alba) · call, social call. https://xeno-canto.org/938617 · https://creativecommons.org/publicdomain/zero/1.0/
+  Separate Sanderling social calls.
+- **CrabSandA.ogg** — DasDeer, Freesound - Sand walk.WAV by DasDeer. https://freesound.org/s/161815/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Quiet sand contact foley, not stridulation.
+- **CrabSandB.ogg** — DasDeer, Freesound - Sand walk.WAV by DasDeer. https://freesound.org/s/161815/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Quiet sand contact foley, not stridulation.
+- **ShoreSwashA.ogg** — ralph.whitehead, Freesound - Waves On The Beach (Sand Wash).wav by ralph.whitehead. https://freesound.org/s/470648/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Close sand wash as a separate wave at the moving tideline.
+- **ShoreSwashB.ogg** — ralph.whitehead, Freesound - Waves On The Beach (Sand Wash).wav by ralph.whitehead. https://freesound.org/s/470648/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Second wash and water draining across sand.
+- **SanderlingC.ogg** — Sonothèque ADVL, Sanderling (Calidris alba) · call, social call. https://xeno-canto.org/938617 · https://creativecommons.org/publicdomain/zero/1.0/
+  Another phrase from the same recording of sanderling social calls.
+
+Edits: excerpts, mono downmix, resampling, band limiting, fades or loop crossfade, soft limiting and level adjustment. Exact settings and file hashes are in recordings.json.
+
+# Antarctic audio credits
+
+- **IceEdgeWind.ogg** — guyburns, Freesound - Wind during snow storm #1.m4a by guyburns. https://freesound.org/s/473815/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Snowstorm wind texture recorded in Tasmania.
+- **UnderIceWater.ogg** — notsawry, Freesound - under the ice, lake ontario, hanlan's beach, canada by notsawry. https://freesound.org/s/841320/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Under-ice hydrophone texture recorded in Lake Ontario.
+- **IceShelfCrackA.ogg** — Vrymaa, Freesound - Ice - Lake fractures by Vrymaa. https://freesound.org/s/737896/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Natural lake ice fractures, used as an ice material analogue.
+- **IceShelfCrackB.ogg** — Vrymaa, Freesound - Ice - Lake fractures by Vrymaa. https://freesound.org/s/737896/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Separate natural ice fractures.
+- **PenguinColonyA.ogg** — Christopher Michel, Life in the Colony. https://commons.wikimedia.org/wiki/File:Life_in_the_Colony.ogv · https://creativecommons.org/licenses/by/2.0/
+  Audio excerpt of emperor penguins in Antarctica.
+- **PenguinColonyB.ogg** — Christopher Michel, Life in the Colony. https://commons.wikimedia.org/wiki/File:Life_in_the_Colony.ogv · https://creativecommons.org/licenses/by/2.0/
+  Second colony excerpt, no animal age inferred.
+- **WeddellDiveWash.ogg** — notsawry, Freesound - under the ice, lake ontario, hanlan's beach, canada by notsawry. https://freesound.org/s/841320/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Short under-ice hydrophone texture for water disturbance during a dive; no seal call.
+- **IceShelfCrackC.ogg** — Vrymaa, Freesound - Ice - Lake fractures by Vrymaa. https://freesound.org/s/737896/ · https://creativecommons.org/publicdomain/zero/1.0/
+  Separate natural ice fracture used as an ice shelf material analogue.
+- **PenguinColonyC.ogg** — Christopher Michel, Life in the Colony. https://commons.wikimedia.org/wiki/File:Life_in_the_Colony.ogv · https://creativecommons.org/licenses/by/2.0/
+  Separate audio excerpt of an emperor penguin colony in Antarctica.
+
+Edits: excerpts, mono downmix, resampling, band limiting, fades or loop crossfade, soft limiting and level adjustment. Exact settings and file hashes are in recordings.json.
+
+# Reef audio credits
+
+- **ReefWaterBed.ogg** — digifishmusic, Freesound - Hydrophone 1 Filtered.mp3 by digifishmusic. https://freesound.org/s/45438/ · https://creativecommons.org/licenses/by/4.0/
+  Marine hydrophone recording; original author attenuated snapping shrimp.
+- **ReefCurrent.ogg** — Thalamus_Lab, Freesound - Granulated Coral Reef - Great Barrier Reef by Thalamus_Lab. https://freesound.org/s/231526/ · https://creativecommons.org/licenses/by/3.0/
+  Processed Great Barrier Reef material; low frequency layer.
+- **ReefBiophony.ogg** — nathanwolek, Freesound - ANMLAqua-snapping-shrimp-choppy-water-20240223 by nathanwolek. https://freesound.org/s/737242/ · https://creativecommons.org/licenses/by/4.0/
+  Off-board snapping shrimp community; not the displayed cleaner shrimp.
+- **UrchinScrape.ogg** — GaryEdstrom, Freesound - Midway Island Surf by GaryEdstrom. https://freesound.org/s/164043/ · https://creativecommons.org/licenses/by/4.0/
+  Calcareous substrate wash excerpt, used as subtle grazing foley.
+- **ParrotfishScrape.ogg** — GaryEdstrom, Freesound - Midway Island Surf by GaryEdstrom. https://freesound.org/s/164043/ · https://creativecommons.org/licenses/by/4.0/
+  Selected grazing demonstration foley; no fish vocalization.
+- **ReefCreviceClicksA.ogg** — iainmccurdy, Freesound - Shrimps and Crustaceans by iainmccurdy. https://freesound.org/s/744210/ · https://creativecommons.org/licenses/by/4.0/
+  Hydrophone recording of shrimp and other crustaceans; a crevice community, not the displayed cleaner shrimp.
+- **ReefCreviceClicksB.ogg** — iainmccurdy, Freesound - Shrimps and Crustaceans by iainmccurdy. https://freesound.org/s/744210/ · https://creativecommons.org/licenses/by/4.0/
+  Separate burst of community clicks with no species-level attribution.
+- **ParrotfishScrapeB.ogg** — GaryEdstrom, Freesound - Midway Island Surf by GaryEdstrom. https://freesound.org/s/164043/ · https://creativecommons.org/licenses/by/4.0/
+  Shorter calcareous scraping analogue, used as grazing foley.
+
+Edits: excerpts, mono downmix, resampling, band limiting, fades or loop crossfade, soft limiting and level adjustment. Exact settings and file hashes are in recordings.json.
+

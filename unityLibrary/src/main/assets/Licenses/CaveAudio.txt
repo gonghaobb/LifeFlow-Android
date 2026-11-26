@@ -1,0 +1,18 @@
+LifeFlow Cave — real horseshoe bat recordings
+
+HorseshoeBatCallsA.wav, HorseshoeBatCallsB.wav, HorseshoeBatBuzz.wav
+Derived from "Rhinolophus hipposideros calls (dkrb)" by Drahkrub.
+Required attribution URL: https://de.wikipedia.org/wiki/Benutzer:Drahkrub
+Source: https://commons.wikimedia.org/wiki/File:Rhinolophus_hipposideros_calls_(dkrb).ogg
+License: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+
+These adapted audio clips are also provided under CC BY-SA 4.0.
+No endorsement by the original author is implied.
+
+Real ultrasonic echolocation of a lesser horseshoe bat (Rhinolophus hipposideros).
+The author slowed the published recording down 20-fold for human hearing.
+LifeFlow preserves that pitch/time ratio and labels the playback accordingly.
+Edits: excerpts at 13.50–16.45 s, 18.50–21.60 s and 25.40–27.90 s;
+32 kHz mono resampling, 70 ms fades, linear gain adjustment, PCM16 WAV encoding.
+No additional pitch shift, time stretch, synthesis or reverb.

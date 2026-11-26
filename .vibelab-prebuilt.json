@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "processor_revision": "il2cpp-prebuild-v6",
+  "il2cpp_so_sha256": "7ec36dc27f189f2afa82772036c8f0813f911efd74db69672d4be2b81fef90f6",
+  "global_metadata_sha256": "2d9c4ea0cef793aab652828f72624a368394eaa6ca6074ba6789efff7f1569b3",
+  "unity_version": "6000.6.3f1",
+  "unity_template_version": "26",
+  "ndk_version": "27.2.12479018",
+  "abi": [
+    "arm64-v8a"
+  ],
+  "target_sdk": 36,
+  "native_inventory": [
+    {
+      "name": "libUnityOpenXR.so",
+      "sha256": "d10e5d6ad2fd9ca6c686d23e7faa7512d88d6dfdf8e26502dcab617f3a377e51"
+    },
+    {
+      "name": "libUnityOpenXRHands.so",
+      "sha256": "db1caa9675ab47bce260c3219de0f98ea6d169549152e7f315587aca25259742"
+    },
+    {
+      "name": "lib_burst_generated.so",
+      "sha256": "2f70ff119286399e0aa3091f33469e776b466b2d746f4f08435d46b5407baa60"
+    },
+    {
+      "name": "libaudioplugin_phonon.so",
+      "sha256": "d2374a0b63220e06cb3e3cd96eb0538557e978a99a8e41fcad15242bed99a60b"
+    },
+    {
+      "name": "libil2cpp.so",
+      "sha256": "7ec36dc27f189f2afa82772036c8f0813f911efd74db69672d4be2b81fef90f6"
+    },
+    {
+      "name": "libmain.so",
+      "sha256": "5210b07b478d42cc104ec5645cb6a15d82aeaa70452bd7f1c105aa4b8fc25a9d"
+    },
+    {
+      "name": "libopenxr_loader.so",
+      "sha256": "2afa03c81a2165bb58d554635bd1065a378e05add44535adbe9e02026d83f6ea"
+    },
+    {
+      "name": "libopenxr_pico.so",
+      "sha256": "1294c73259f471655b6e805e49f0d6fbc19940308f507be14c6dda685569efe7"
+    },
+    {
+      "name": "libphonon.so",
+      "sha256": "05b953634ad38fb6b1307cadd4d3be78e61c07205e38db958789ca14f4c70487"
+    },
+    {
+      "name": "libpxrplatformloader.so",
+      "sha256": "67f092e8aad6d573e6362f35ccc98bd2eabf737526f35f325428c5741b8d033d"
+    },
+    {
+      "name": "libunity.so",
+      "sha256": "860eb69a74c86946d02df38bccf8a69ff844e0328f338ffc099ac1284bb6aa96"
+    }
+  ],
+  "generated_at": "2026-11-26T08:43:22.747744+00:00"
+}

@@ -1,0 +1,57 @@
+# Forest field recordings
+
+These are edited real recordings, including field recordings and recorded
+leaf-material movement foley. No animal calls or environmental sounds were
+synthesized. All files are mono, 48 kHz Ogg Vorbis so the runtime spatializer
+can position each source independently.
+
+| Delivered recordings | Original / author | License |
+| --- | --- | --- |
+| `GreatTit_A.ogg`, `GreatTit_B.ogg` | [Great Tit (Parus major), W1CDR0001393 BD1](https://commons.wikimedia.org/wiki/File:Great_Tit_(Parus_major)_(W1CDR0001393_BD1).ogg). Recorded by Lawrence Shove, April 1968, UK. © The British Library Board. | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `Robin_A.ogg`, `Robin_B.ogg` | [European Robin (Erithacus rubecula), W1CDR0001425 BD16](https://commons.wikimedia.org/wiki/File:European_Robin_(Erithacus_rubecula)_(W1CDR0001425_BD16).ogg). Recorded by Lawrence Shove, 26 February 1961, Culver, Devon, England. © The British Library Board. | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `TawnyOwl_Hoot.ogg` | [Strix aluco male.oga](https://commons.wikimedia.org/wiki/File:Strix_aluco_male.oga). Vianney Bajart (Vnyyy), 21 April 2018, Haute-Savoie, France. | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `Woodpecker_Drum.ogg` | Audio extracted from [Buntspecht Trommeln.ogv](https://commons.wikimedia.org/wiki/File:Buntspecht_Trommeln.ogv). Cornelst, 29 April 2020, Freiburg, Germany. Male great spotted woodpecker (Dendrocopos major) drumming on an oak branch. | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `Foliage_West.ogg`, `Foliage_East.ogg` | [Wind(leaves).WAV](https://freesound.org/people/o_ciz/sounds/475448/), o_ciz, published 26 June 2019. Blowing wind and rustling leaves; obtained from the author's publicly available high-quality MP3 preview. | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `Blackbird_A.ogg`, `Blackbird_B.ogg` | [Common Blackbird (Turdus merula), W1CDR0001425 BD22](https://commons.wikimedia.org/wiki/File:Common_Blackbird_(Turdus_merula)_(W1CDR0001425_BD22).ogg). Lawrence Shove, 5 May 1961, woodland at Culver, Devon, England. © The British Library Board. | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `Nuthatch_A.ogg`, `Nuthatch_B.ogg` | [Eurasian Nuthatch (Sitta europaea), W1CDR0001520 BD24](https://commons.wikimedia.org/wiki/File:Eurasian_Nuthatch_(Sitta_europaea)_(W1CDR0001520_BD24).ogg). Aubrey John Williams, 8 April 1973, Frensham Great Pond, Surrey, England. © The British Library Board. | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `SongThrush_A.ogg`, `SongThrush_B.ogg` | [Turdus philomelos - Song Trush 6964](https://commons.wikimedia.org/wiki/File:Turdus_philomelos_-_Song_Trush_6964.ogg). T. Voekler / Thomas Voekler (Teacoolish), 12 April 2008, Cologne, Germany. | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `RedFox_Bark.ogg` | [Fox Barking](https://freesound.org/people/gadzooks/sounds/397655/), gadzooks, published 15 July 2017. Wild fox recorded at approximately 1 AM in Surrey Hills, UK; the original animal was distant. Public high-quality MP3 preview. | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `Hedgehog_Snuffle.ogg` | [Hedgehog.wav](https://freesound.org/people/juskiddink/sounds/58289/), juskiddink, published 1 August 2008. Wild hedgehog recorded in woods, including huffing; the author does not supply a scientific species identification. Used as a hedgehog behaviour illustration, not as a verified species identification. Public high-quality MP3 preview. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `CarderBee_Foraging.ogg` | [bumblebee.wav](https://freesound.org/people/reinsamba/sounds/96178/), reinsamba, published 6 May 2010. Mixed recording of large bee fly (Bombylius major) and common carder bumblebee (Bombus pascuorum) visiting white deadnettle north of Cologne, Germany. Used as an illustrative flight layer; the excerpt is not asserted to isolate Bombus pascuorum. Public high-quality MP3 preview. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `WoodMouse_LeafMovement.ogg`, `RedSquirrel_LeafMovement.ogg` | [27-Leaves](https://freesound.org/people/klinkenstecker/sounds/850003/), klinkenstecker, published 9 April 2026. Real close-up dry-leaf material recording. Separate excerpts serve as movement foley for the mouse and squirrel; these are neither animal vocalizations nor recordings of either animal. Public high-quality MP3 preview. | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+
+LifeFlow edits: selected excerpts; mono downmix; resampling to 48 kHz; gentle
+high-pass filtering; selected low-pass filtering on hedgehog/flight material;
+level adjustment; 60 ms fades on wildlife phrases; 2 s
+crossfades at foliage loop seams; Ogg Vorbis encoding. See `recordings.json` for
+exact original time ranges, filter cutoffs, applied gain, source URLs, source
+hashes and delivered-file hashes.
+
+The edited bird recordings other than the song-thrush excerpts and the binaural compilations
+`Deliverables/ForestAudio/ForestSpatialAudioPreview.wav` and
+`Deliverables/ForestAudio/ForestSpatialComparison.wav` and
+`Deliverables/ForestAudio/ForestAcousticsComparison.wav` are distributed under
+CC BY-SA 4.0. Song-thrush source excerpts retain CC BY-SA 3.0; the compilations
+use the later-version adaptation option. Preserve attribution, license links and modification notices when
+redistributing these recordings or further adaptations. The foliage recordings
+remain available under CC0 1.0. These notices describe the audio assets; other
+project content retains its own licensing. Fox and movement foley are CC0;
+hedgehog and mixed foraging excerpts are CC BY 4.0.
+
+`species-profiles.json` documents all twenty animal species. Winter-moth larvae,
+garden snails, earthworms, stag beetles, ground beetles, woodlice, centipedes and
+speckled-wood butterflies have deliberately quiet profiles at this listening
+scale. No invented audible vocalizations, transposed mouse ultrasound or
+American-red-squirrel substitutions are used.
+
+Steam Audio 4.8.1 by Valve Corporation provides the runtime HRTF spatializer and
+the offline binaural rendering, native geometric occlusion, frequency-dependent
+transmission, baked diffraction paths and reflected convolution rendering used
+for the previews. The acoustic comparison processes the credited woodpecker
+recording through these effects at a clear and a tree-occluded listening position.
+Licensed under Apache 2.0:
+`Assets/Plugins/SteamAudio/LICENSE.md`.
+
+The same recording credits are shipped in
+`Assets/StreamingAssets/Licenses/ForestAudio.txt`; the Steam Audio license is
+shipped beside it. Source and license pages checked on 2026-11-22.
