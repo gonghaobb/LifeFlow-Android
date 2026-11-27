@@ -53,6 +53,8 @@ the GameActivity glue (`libgame.so`) and includes the NDK C++ runtime.
 - Compared the complete native library set and SHA-256 hashes between both APKs.
 - APK ZIP alignment passed `zipalign -c -P 16 -v 4`.
 - 10/16 libraries have LOAD alignment of at least 16 KiB.
+- Verified the merged APK contains `pvr.app.type=vr` and
+  `pvr.display.orientation=180`.
 
 `.vibelab-prebuilt.json` uses the official `il2cpp-prebuild-v6` schema and
 records every submitted `jniLibs/arm64-v8a/*.so` and the metadata hash.

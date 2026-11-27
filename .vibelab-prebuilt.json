@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "processor_revision": "il2cpp-prebuild-v6",
-  "il2cpp_so_sha256": "7ec36dc27f189f2afa82772036c8f0813f911efd74db69672d4be2b81fef90f6",
-  "global_metadata_sha256": "2d9c4ea0cef793aab652828f72624a368394eaa6ca6074ba6789efff7f1569b3",
+  "il2cpp_so_sha256": "2715bdb7fa0a2c07e276dc87313af25880a68338a8cef32f806443adcd332b91",
+  "global_metadata_sha256": "1a06b4cad3a2622a1d59babaa0cdde95981c32e888a3164154afcf3501c31681",
   "unity_version": "6000.6.3f1",
   "unity_template_version": "26",
   "ndk_version": "27.2.12479018",
@@ -21,7 +21,7 @@
     },
     {
       "name": "lib_burst_generated.so",
-      "sha256": "2f70ff119286399e0aa3091f33469e776b466b2d746f4f08435d46b5407baa60"
+      "sha256": "7c7a61fdde2e6167950c0cd0a0dcf7ba17d816bb5aabae4c7e1ce3d4c87b0492"
     },
     {
       "name": "libaudioplugin_phonon.so",
@@ -29,7 +29,7 @@
     },
     {
       "name": "libil2cpp.so",
-      "sha256": "7ec36dc27f189f2afa82772036c8f0813f911efd74db69672d4be2b81fef90f6"
+      "sha256": "2715bdb7fa0a2c07e276dc87313af25880a68338a8cef32f806443adcd332b91"
     },
     {
       "name": "libmain.so",
@@ -53,8 +53,8 @@
     },
     {
       "name": "libunity.so",
-      "sha256": "860eb69a74c86946d02df38bccf8a69ff844e0328f338ffc099ac1284bb6aa96"
+      "sha256": "67c90e70edf0a2296f446add61f77d2e4c7b70a1431f86492a7c0d632adab8f8"
     }
   ],
-  "generated_at": "2026-11-26T08:43:22.747744+00:00"
+  "generated_at": "2026-11-27T08:47:44Z"
 }
