@@ -1,0 +1,2 @@
+# Preserve Unity's serialized binary fragments byte for byte.
+unityLibrary/src/main/assets/bin/Data/*.split[0-9]* binary
