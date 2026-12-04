@@ -18,3 +18,5 @@
 /unityLibrary/xrmanifest.androidlib/build/
 /unityLibrary/xrmanifest.androidlib/.gradle/
 /unityLibrary/xrmanifest.androidlib/.cxx/
+
+/unityLibrary/src/main/Il2CppOutputProject/

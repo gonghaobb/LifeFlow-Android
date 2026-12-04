@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "processor_revision": "il2cpp-prebuild-v6",
-  "il2cpp_so_sha256": "29de98d57222fb729ab0ba5522e96146a3c745d6079dc1a82927f759cedb3637",
-  "global_metadata_sha256": "7d074fb2762c95b80f58a7ac5b4e54ab9a02d28476d1f5b49e10f4afefa68610",
+  "il2cpp_so_sha256": "68b521fde55ac3e47c274a86a92f8cc73c60e85483824dc1ca996c2dd3798a2e",
+  "global_metadata_sha256": "6a3df13bdc36268b2dc030d0033f44643689fff8450bfe010635542fbc46e670",
   "unity_version": "6000.6.3f1",
   "unity_template_version": "26",
   "ndk_version": "27.2.12479018",
@@ -11,6 +11,18 @@
   ],
   "target_sdk": 36,
   "native_inventory": [
+    {
+      "name": "libPicoAmbisonicDecoder.so",
+      "sha256": "a90306834e8200e419b8786944b112129e2193b302544bc8b2ea6df340dcb8d4"
+    },
+    {
+      "name": "libPicoAudioRouter.so",
+      "sha256": "8815989163d1b09f78c575eea7b8e0646d13ec4a81fa36ba6d565907b5153869"
+    },
+    {
+      "name": "libPicoAudioSDKUnityNativePlugin.so",
+      "sha256": "347d5f94c94774e181ab1649257c36e2169c6e786342da6a3041bd3e16172449"
+    },
     {
       "name": "libUnityOpenXR.so",
       "sha256": "d10e5d6ad2fd9ca6c686d23e7faa7512d88d6dfdf8e26502dcab617f3a377e51"
@@ -21,7 +33,7 @@
     },
     {
       "name": "lib_burst_generated.so",
-      "sha256": "7c7a61fdde2e6167950c0cd0a0dcf7ba17d816bb5aabae4c7e1ce3d4c87b0492"
+      "sha256": "fed2f59630f968b26f4ca9f7f7ea5a3ab8e4370443154498134f7ab1b89e83ad"
     },
     {
       "name": "libaudioplugin_phonon.so",
@@ -29,32 +41,20 @@
     },
     {
       "name": "libil2cpp.so",
-      "sha256": "29de98d57222fb729ab0ba5522e96146a3c745d6079dc1a82927f759cedb3637"
+      "sha256": "68b521fde55ac3e47c274a86a92f8cc73c60e85483824dc1ca996c2dd3798a2e"
     },
     {
       "name": "libmain.so",
       "sha256": "5210b07b478d42cc104ec5645cb6a15d82aeaa70452bd7f1c105aa4b8fc25a9d"
     },
     {
-      "name": "libopenxr_loader.so",
-      "sha256": "2afa03c81a2165bb58d554635bd1065a378e05add44535adbe9e02026d83f6ea"
-    },
-    {
-      "name": "libopenxr_pico.so",
-      "sha256": "1294c73259f471655b6e805e49f0d6fbc19940308f507be14c6dda685569efe7"
-    },
-    {
       "name": "libphonon.so",
       "sha256": "05b953634ad38fb6b1307cadd4d3be78e61c07205e38db958789ca14f4c70487"
     },
     {
-      "name": "libpxrplatformloader.so",
-      "sha256": "67f092e8aad6d573e6362f35ccc98bd2eabf737526f35f325428c5741b8d033d"
-    },
-    {
       "name": "libunity.so",
-      "sha256": "86226f52e57a3b3628c78e31a055610da7145f0c0b38e4b2f0854d1022d20181"
+      "sha256": "cc788f06cca0a6c52c5694373650790b0dc8e25cbee98d8bc83887079ccba67c"
     }
   ],
-  "generated_at": "2026-12-02T05:31:13Z"
+  "generated_at": "2026-12-04T16:50:44Z"
 }

@@ -1,86 +1,47 @@
-# LifeFlow · PICO VibeLab Android Project
+# LifeFlow · PICO VibeLab Android 工程
 
-LifeFlow is an immersive ecology experience for PICO, with forest, grassland,
-desert, coast, Antarctic, coral and cave ecosystems. This repository contains the exported Android
-Gradle project, including precompiled ARM64 IL2CPP libraries and Unity assets.
-All eight enabled Unity scenes are included, starting with `Life.unity`.
+这是 LifeFlow 单独用于 VibeLab 云端构建的 Android Gradle 工程。仓库根目录即工程根目录，只有 `launcher` 是 Application 模块。PICO 源工程快照为 `c17fef9d648717a0ea7427a80bcf9b7e52c97b5a`。
 
-The project was prepared according to the
-[PICO VibeLab requirements](https://developer-cn.picoxr.com/document/distribute/pico-vibelab-requirements/).
-The Gradle project root is the repository root.
+本版包含 9 个场景，以 Life 总览为入口，并包含森林、沙漠、海岸、南极、珊瑚礁、草原、洞穴、火山。
 
-## Build configuration
-
-| Setting | Value |
+| 配置 | 值 |
 | --- | --- |
-| Unity | 6000.6.3f1 |
-| Unity export template | 26 |
-| Backend / ABI | IL2CPP / arm64-v8a |
-| Package | com.ShiliuStudio.LifeFlow |
-| Version | 0.1.0 (1) |
-| compileSdk / targetSdk / minSdk | 36 / 36 / 26 |
-| Gradle / Android Gradle Plugin | 9.3.1 / 9.1.1 |
-| JDK / NDK / CMake | 17 / 27.2.12479018 (r27c) / 3.22.1 |
-| Application module | launcher |
-| Additional module | unityLibrary:xrmanifest.androidlib |
+| 包名 | `com.ShiliuStudio.LifeFlow` |
+| 版本 | `0.1.0`（`versionCode 1`） |
+| Unity | `6000.6.3f1`，导出模板 26 |
+| Scripting Backend / ABI | IL2CPP / `arm64-v8a` |
+| compileSdk / targetSdk / minSdk | 36 / 36 / 29 |
+| Gradle / AGP | 9.3.1 / 9.1.1 |
+| Unity 工具链 | JDK 17 / NDK `27.2.12479018`（r27c） |
 
-## Local build
+## 本地终验
 
-Use the Unity Android toolchain declared in `gradle.properties`.
-Set `JAVA_HOME`, `ANDROID_HOME` and `ANDROID_SDK_ROOT` to those toolchain
-directories. With Gradle 9.3.1 available, run:
+使用 Unity 同版本自带工具链。将 `JAVA_HOME`、`ANDROID_HOME` 和 `ANDROID_SDK_ROOT` 指向该 Unity 安装提供的 JDK 和 SDK，然后从仓库根目录运行：
 
 ```sh
 gradle :launcher:assembleRelease --console=plain --no-daemon
 ```
 
-The Unity export includes the original `gradle/` wrapper configuration,
-but does not include a `gradlew` launcher. An installed Gradle 9.3.1 or
-Unity's bundled Gradle launcher can be used.
+上面的 `gradle` 使用 Unity 自带的 9.3.1 或同版 Gradle。Unity 导出不包含 `gradlew`，保留原 `gradle/wrapper/gradle-wrapper.properties`。
 
-The `buildIl2Cpp` task retains its original body and is disabled.
-`libil2cpp.so` was compiled using the declared Unity NDK, and the
-generated C++ intermediate project has been removed. CMake builds
-the GameActivity glue (`libgame.so`) and includes the NDK C++ runtime.
+构建应显示 `:unityLibrary:buildIl2Cpp SKIPPED`，并且只生成一个 Release APK。`.vibelab-prebuilt.json` 记录了预编译的 `libil2cpp.so`、同次导出的 `global-metadata.dat` 和提交目录中的原生库哈希。Release 保留 Unity 默认的 debug 签名供本地验证，正式 APK 由 VibeLab 签名。
 
-## Validation performed
+## 更新与提交
 
-- Forced a real `:unityLibrary:buildIl2Cpp --rerun` build.
-- Built `:launcher:assembleRelease` before and after cleanup.
-- Final clean build succeeded with `buildIl2Cpp SKIPPED`.
-- Checked all 16 APK native libraries as ELF64 AArch64.
-- Checked IL2CPP Android note: r27c / build 12479018.
-- Compared the complete native library set and SHA-256 hashes between both APKs.
-- APK ZIP alignment passed `zipalign -c -P 16 -v 4`.
-- 10/16 libraries have LOAD alignment of at least 16 KiB.
-- Verified the merged APK contains `pvr.app.type=vr` and
-  `pvr.display.orientation=180`.
+1. 下次从 PICO 分支导出到**新的空目录**。Android Build Profile 使用 **Default** 压缩，保留 Unity 的资源分片；Publishing Settings 关闭 **Custom Keystore**；只勾选 `ARM64`，保持 IL2CPP、关闭符号导出。
+2. 使用新导出执行 `:unityLibrary:buildIl2Cpp --rerun`，校验后禁用该任务。不要把上一次的 `libil2cpp.so`、资源分片或预编译清单复制到新导出。清理 `local.properties`、IL2CPP 中间产物、缓存、签名材料和 APK，再跑一次 Release 终验。
+3. 提交并推送本仓库的新版本后，从仓库根目录执行 `git rev-parse HEAD`。在 VibeLab 填写 `https://github.com/gonghaobb/LifeFlow-Android` 和这个完整 40 位 commit ID。平台拉取该 commit 进行构建和签名。
 
-`.vibelab-prebuilt.json` uses the official `il2cpp-prebuild-v6` schema and
-records every submitted `jniLibs/arm64-v8a/*.so` and the metadata hash.
-APK outputs, intermediate build folders, generated IL2CPP C++ files,
-`local.properties` and signing keys are excluded.
+本次已整理的工作区可以用下面的命令提交：
 
-## Compatibility notes
+```sh
+git status --short
+git add -A
+git commit -m "Prepare LifeFlow Android export for PICO VibeLab"
+git push origin main
+git rev-parse HEAD
+```
 
-Native plugin dependencies include PICO OpenXR, Unity OpenXR and Steam Audio.
-Page size policy is `warn`: libraries with alignment below 16 KiB are recorded
-below. ZIP alignment does not prove runtime compatibility on a 16 KiB device.
+本地 Release 验证与云端构建、头显启动是不同检查。正式送审前，在平台确认构建成功，并在目标头显确认首帧和主要 XR 交互。
 
-- `libCameraRenderingPlugin.so`: LOAD 0x1000, 0x1000, 0x1000, AAR: CameraRenderingPlugin.aar.
-- `libPICO_TOBAPI.so`: LOAD 0x1000, 0x1000, 0x1000, AAR: tob_api-release.aar.
-- `libopenxr_loader.so`: LOAD 0x1000, 0x1000, jniLibs plugin.
-- `libopenxr_pico.so`: LOAD 0x1000, 0x1000, 0x1000, jniLibs plugin.
-- `libpvrcapturelib.so`: LOAD 0x1000, 0x1000, 0x1000, AAR: capturelib-0.0.7.aar.
-- `libpxrplatformloader.so`: LOAD 0x1000, 0x1000, jniLibs plugin.
-
-Local validation does not establish a successful PICO cloud build or headset
-runtime validation. Those checks remain to be performed on the platform/device.
-Local Unity installation paths in `gradle.properties` are intentionally
-preserved; PICO replaces these paths during its build.
-
-## Submit to VibeLab
-
-Use this public repository URL and the full 40-character Git commit ID.
-The platform builds and signs the APK; do not submit a standalone APK or the
-Unity source project as the build input. Submit a new commit for each update.
+官方依据：[PICO VibeLab Unity 应用的提交要求](https://developer-cn.picoxr.com/document/distribute/pico-vibelab-requirements/)。

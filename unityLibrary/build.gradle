@@ -4,17 +4,14 @@ apply from: '../shared/common.gradle'
 
 dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
-    implementation(name: 'capturelib-0.0.7', ext:'aar')
-    implementation(name: 'CameraRenderingPlugin', ext:'aar')
     implementation(name: 'tobservicelib-release', ext:'aar')
+    implementation(name: 'platformloader', ext:'aar')
+    implementation(name: 'PxrPlatform', ext:'aar')
+    implementation(name: 'LoaderForUnitySDK', ext:'aar')
     implementation(name: 'tob_api-release', ext:'aar')
-    implementation(name: 'BAuthLib-1.0.0', ext:'aar')
-    implementation(name: 'com.unity3d.insights', ext:'aar')
+    implementation(name: 'capturelib-release', ext:'aar')
+    implementation(name: 'CameraRenderingPlugin', ext:'aar')
     implementation project(':unityLibrary:xrmanifest.androidlib')
-    implementation 'androidx.appcompat:appcompat:1.6.1'
-    implementation 'androidx.core:core:1.9.0'
-    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
-    implementation 'androidx.games:games-activity:4.4.0'
 }
 
 android {
@@ -31,18 +28,12 @@ android {
 
     defaultConfig {
         consumerProguardFiles "proguard-unity.txt"
-        minSdk 26
+        minSdk 29
         targetSdk 36
 
         ndk {
             abiFilters "arm64-v8a"
             debugSymbolLevel "none"
-        }
-
-        externalNativeBuild {
-            cmake {
-                arguments "-DANDROID_STL=c++_shared", "-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON"
-            }
         }
     }
 
@@ -62,17 +53,6 @@ android {
     }
 }
 
-
-android.externalNativeBuild {
-    cmake {
-        version "3.22.1"
-        path "src/main/cpp/CMakeLists.txt"
-    }
-}
-
-android.buildFeatures {
-    prefab true
-}
 
 tasks.register('buildIl2Cpp') {
     def workingDir = projectDir.toString().replaceAll('\\\\', '/');
@@ -229,4 +209,5 @@ def execCommand(String workDir, List<String> command, Map<String, String> env = 
     }
 }
 
+// VibeLab packages the ARM64 library compiled with this export.
 tasks.named('buildIl2Cpp').configure { enabled = false }

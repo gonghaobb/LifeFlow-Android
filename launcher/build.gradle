@@ -22,7 +22,7 @@ android {
     defaultConfig {
         applicationId "com.ShiliuStudio.LifeFlow"
         versionName "0.1.0"
-        minSdk 26
+        minSdk 29
         targetSdk 36
         versionCode 1
 

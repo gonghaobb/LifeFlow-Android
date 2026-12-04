@@ -1,0 +1,11 @@
+Forest photographic surfaces
+
+WoodlandLitter.png — Forest Ground 01, Rob Tuytel
+https://polyhaven.com/a/forrest_ground_01
+
+WoodlandStone.png — Rock Boulder Dry, Dimitrios Savva (photography),
+Rico Cilliers (processing)
+https://polyhaven.com/a/rock_boulder_dry
+
+Poly Haven, CC0 1.0 Universal: https://polyhaven.com/license
+LifeFlow combined the source color, ambient occlusion, and height maps.
